@@ -149,6 +149,6 @@ public class QueryChanController : MonoBehaviour
 ```
 <br>
 
-```
+### 그 외
 - ctrl + s : 저장
 - shift + click : 땅 내려감
