@@ -45,7 +45,5 @@
 
 - **C / C++ 실습 코드**: Windows 환경에서 Visual Studio 등으로 컴파일해 실행합니다. (`windows.h`, `conio.h` 사용)
 - **카페 생존일지**: `카페생존일지_최종.html` 파일을 브라우저(Chrome 권장)로 열면 바로 플레이할 수 있습니다.
-- **Unity 실습 (12/04)**: Unity Hub → `Add` → `Add project from disk` → `1204(12)/unity` 폴더 선택 후 열기 (Unity 6 / 6000.6 사용)
-  - 저장소에는 `Assets`, `Packages`, `ProjectSettings`만 올라가 있으며, `Library` 등은 처음 열 때 자동으로 다시 만들어집니다.
 - **크리스마스 선물 대작전 (12/11)**: Unity Hub → `Add` → `Add project from disk` → `1211(13)` 폴더 선택 후 Unity 6000.6.11f1로 열기
   - 조작: `←` `→` 이동, `Space` 점프 / 오프닝 영상은 `ESC`로 건너뛰기
