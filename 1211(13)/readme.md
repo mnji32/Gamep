@@ -78,6 +78,6 @@
 
 ## ▶️ 실행 방법
 
-1. Unity Hub에서 **Add → Add project from disk**를 눌러 이 폴더를 선택
+1. Unity Hub에서 **Add → Add project from disk**를 눌러 이 폴더 안의 `Unity` 폴더를 선택를 선택
 2. Unity 버전 **6000.6.11f1**로 열어요. 처음 열 때는 `Library` 폴더를 새로 만드느라 시간이 조금 걸려요.
 3. `Assets/Scenes`의 씬을 열고 ▶(Play)를 눌러요.
